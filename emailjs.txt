@@ -1,0 +1,14 @@
+service_x3nhek5    -----------Service ID
+template_et075pg   -----------Template ID
+Hulu5dA_l0PPWWq1V   -----Public key
+
+
+Body of the mail
+{{passcode}}
+{{time}}.
+[Company Name]
+
+
+
+To address
+{{email}}
